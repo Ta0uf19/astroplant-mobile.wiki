@@ -25,5 +25,6 @@ This command checks your environment and displays a report of the status of your
 ***
 
 As next step you can learn more about the project structure
+
 [The project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
 
