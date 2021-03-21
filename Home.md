@@ -5,6 +5,7 @@
 * [Figma](https://www.figma.com/file/sAlfb3nkknUIM2H36un6Ky/Astroplant?node-id=14%3A11)
 * [UI Components](https://github.com/Ta0uf19/astroplant-mobile/wiki/Custom-Widgets)
 * [Project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
+* [Libraries & Tools Used](https://github.com/Ta0uf19/astroplant-mobile/wiki/Libraries-&-Tools-Used)
 
 ### Developement
 * [Getting Started](https://github.com/Ta0uf19/astroplant-mobile/wiki/Getting-started)
