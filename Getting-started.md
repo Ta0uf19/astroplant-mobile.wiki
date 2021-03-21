@@ -24,7 +24,8 @@ This command checks your environment and displays a report of the status of your
 
 ***
 
-As next step you can learn more about the project structure
+As next step you can learn more about the project structure and libraries & tools used
 
-[The project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
+* [Project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
+* [Libraries & Tools Used](https://github.com/Ta0uf19/astroplant-mobile/wiki/Libraries-&-Tools-Used)
 
