@@ -20,3 +20,10 @@ This command checks your environment and displays a report of the status of your
 [Visual Studio Code](https://flutter.dev/docs/get-started/editor?tab=vscode)
 
 **3. Generate code**
+
+
+***
+
+As next step you can learn more about the project structure
+[The project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
+
