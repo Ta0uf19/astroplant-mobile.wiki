@@ -10,4 +10,4 @@
 * Getting Started
 
 ### Roadmap
-* [Backlog](https://github.com/Ta0uf19/astroplant-mobile/wiki/Roadmap)
+* [Backlog](https://github.com/Ta0uf19/astroplant-mobile/wiki/Backlog-Roadmap)
