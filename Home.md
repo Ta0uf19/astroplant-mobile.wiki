@@ -7,7 +7,7 @@
 * [Project structure](https://github.com/Ta0uf19/astroplant-mobile/wiki/Project-structure)
 
 ### Developement
-* Getting Started
+* [Getting Started](https://github.com/Ta0uf19/astroplant-mobile/wiki/Getting-started)
 
 ### Roadmap
 * [Backlog](https://github.com/Ta0uf19/astroplant-mobile/wiki/Backlog-Roadmap)
